@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    
+    <!-- City Selector -->
+    <div class="slt">
+      <label for="city">Select a City:</label>
+      <select id="city" name="city">
+        <option value="sialkot">Sialkot</option>
+        <option value="karachi">Karachi</option>
+        <option value="lahore">Lahore</option>
+        <option value="islamabad">Islamabad</option>
+        <option value="rawalpindi">Rawalpindi</option>
+        <option value="faisalabad">Faisalabad</option>
+        <option value="multan">Multan</option>
+        <option value="peshawar">Peshawar</option>
+        <option value="quetta">Quetta</option>
+        <option value="gujranwala">Gujranwala</option>
+      </select>
+    </div>
+
+    <!-- Live Temperature -->
+    <h2 class="live">--°C</h2>
+
+    <!-- Current Weather Data -->
+    <div class="data">
+      <div class="card">
+        <h3 class="max">Max: --°C</h3>
+      </div>
+      <div class="card">
+        <h3 class="min">Min: --°C</h3>
+      </div>
+      <div class="card">
+        <h3 class="avg">Avg: --°C</h3>
+      </div>
+    </div>
+
+    <!-- Weather Status -->
+    <p class="status">Loading weather...</p>
+
+    <!-- 7 Day Forecast -->
+    <h2>7 Day Forecast</h2>
+    <div class="forecast">
+      <!-- JavaScript will fill this with cards for each day -->
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

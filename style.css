@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  padding: 20px; /* add breathing space */
+  font-family: 'Comic Neue', cursive;
+  background: linear-gradient(135deg, #0a192f, #1e3a8a);
+  color: white;
+  display: flex;
+  justify-content: center;
+  /* remove align-items: center and height:100vh */
+  min-height: 100vh;
+}
+.container {
+  text-align: center;
+  width: 90%;
+  max-width: 800px;
+}
+
+.slt {
+  margin-bottom: 30px;
+  font-size: 24px;
+}
+
+label {
+  margin-right: 10px;
+}
+
+select {
+  height: 2.2rem;
+  width: 8rem;
+  border-radius: 12px;
+  border: none;
+  padding: 4px 10px;
+  font-size: 16px;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  outline: none;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+}
+
+select option {
+  color: black; /* dropdown text */
+}
+
+.live {
+  font-size: 80px;
+  margin: 30px 0;
+}
+
+.data {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px 30px;
+  border-radius: 15px;
+  min-width: 120px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  cursor:pointer;
+}
+
+.status {
+  margin-top: 30px;
+  font-size: 20px;
+  font-style: italic;
+  color: #cbd5e1;
+}
+
+.forecast {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap:wrap;
+    margin:50px;
+    gap:50px;
+}
